@@ -20,9 +20,6 @@
 - [Screenshots](#-screenshots)
 - [Demo Queries](#-demo-queries)
 - [Performance](#-performance)
-- [Contributing](#-contributing)
-- [Future Enhancements](#-future-enhancements)
-- [License](#-license)
 
 ## 🎯 Overview
 
@@ -82,7 +79,7 @@ graph TD
     H --> I[Final Results Display]
     
     J[User Filters] --> E
-    K[Amazon Dataset] --> D
+    K[Dataset] --> D
 ```
 
 ### Data Flow
@@ -200,6 +197,7 @@ Each laptop record contains:
   "RAM_Type": "DDR4",
   "Operating_System": "Windows 11 Pro",
   "Special_Feature": "Intel UHD 620 Graphics"
+   "Description": "Lenovo ThinkPad T480 14\" Laptop Intel Core i5 16GB RAM 256GB SSD..."
 }
 ```
 
@@ -212,7 +210,7 @@ Each laptop record contains:
 - **Update Frequency**: Weekly (can be automated)
 
 ### Data Pipeline
-1. **Collection**: Web scraping from Amazon
+1. **Collection**: Web crawling and wib scraping from Amazon
 2. **Processing**: Clean and normalize specifications
 3. **Embedding**: Generate vectors using Jina AI
 4. **Storage**: Upload to Qdrant vector database
@@ -238,7 +236,7 @@ Each laptop record contains:
 - **Requests**: HTTP client for API calls
 - **PIL**: Image processing and display
 
-### **Infrastructure**
+### **Infrastructure** (in progress)
 - **Cloud Deployment**: Streamlit Cloud / Heroku
 - **Vector Storage**: Qdrant Cloud clusters
 - **CDN**: Amazon S3 for product images
@@ -295,8 +293,8 @@ Each laptop record contains:
 ## ⚡ Performance
 
 ### Response Times
-- **Average Search**: < 2 seconds
-- **With Filters**: < 3 seconds
+- **Average Search**: < 5-10 seconds
+- **With Filters**: < 10-20 seconds
 - **AI Description**: < 1 second
 - **Image Loading**: < 500ms
 
@@ -311,52 +309,6 @@ Each laptop record contains:
 - **Database Size**: 10,000+ products supported
 - **API Rate Limits**: Optimized for production usage
 - **Cache Strategy**: Results cached for common queries
-
-## 🤝 Contributing
-
-We welcome contributions! Here's how you can help:
-
-### Development Setup
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature-name`
-3. Make your changes and test thoroughly
-4. Submit a pull request with detailed description
-
-### Areas for Contribution
-- 🐛 **Bug Fixes**: Report and fix issues
-- ✨ **New Features**: Implement enhancement ideas
-- 📚 **Documentation**: Improve README and code comments
-- 🧪 **Testing**: Add unit tests and integration tests
-- 🎨 **UI/UX**: Enhance user interface and experience
-
-### Code Style
-- Follow PEP 8 Python style guidelines
-- Add docstrings to all functions
-- Include type hints where appropriate
-- Write meaningful commit messages
-
-## 🚀 Future Enhancements
-
-### Short Term (1-3 months)
-- [ ] **Image Search**: Upload laptop images for visual similarity
-- [ ] **Price Tracking**: Historical price data and alerts
-- [ ] **User Accounts**: Save searches and favorites
-- [ ] **Comparison Tool**: Side-by-side laptop comparison
-- [ ] **Review Integration**: User reviews and ratings
-
-### Medium Term (3-6 months)
-- [ ] **Voice Search**: Speech-to-text query input
-- [ ] **Mobile App**: Native iOS and Android applications
-- [ ] **Recommendation Engine**: "Users like you also viewed"
-- [ ] **Advanced Analytics**: User behavior insights
-- [ ] **Multi-language**: Support for additional languages
-
-### Long Term (6+ months)
-- [ ] **AR Visualization**: 3D laptop previews
-- [ ] **Price Negotiation**: AI-powered price optimization
-- [ ] **Enterprise Features**: Bulk purchasing, procurement
-- [ ] **Global Expansion**: International marketplaces
-- [ ] **Blockchain Integration**: Verified product authenticity
 
 ## 📈 Business Applications
 
@@ -375,66 +327,13 @@ We welcome contributions! Here's how you can help:
 - Bulk purchasing optimization
 - Policy compliance checking
 
-## 🔧 Troubleshooting
-
-### Common Issues
-
-#### API Key Errors
-```bash
-Error: Invalid Jina API key
-Solution: Check your .env file and API key validity
-```
-
-#### Qdrant Connection Issues
-```bash
-Error: Cannot connect to Qdrant
-Solution: Verify cluster URL and API key
-```
-
-#### Slow Performance
-```bash
-Issue: Search takes >5 seconds
-Solutions: 
-- Check internet connection
-- Verify API rate limits
-- Consider result caching
-```
-
-#### Empty Results
-```bash
-Issue: No laptops found
-Solutions:
-- Try broader search terms
-- Remove some filters
-- Check dataset connectivity
-```
-
-### Debug Mode
-Enable debug logging:
-```python
-import logging
-logging.basicConfig(level=logging.DEBUG)
-```
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-### MIT License Summary
-- ✅ Commercial use allowed
-- ✅ Modification allowed  
-- ✅ Distribution allowed
-- ✅ Private use allowed
-- ❌ Warranty not provided
-- ❌ Liability not accepted
-
 ## 👨‍💻 Author
 
-**[Your Name]**
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
-- 🐱 GitHub: [@yourusername](https://github.com/yourusername)
-- 🌐 Portfolio: [yourportfolio.com](https://yourportfolio.com)
+**Ali Guinga**
+- 📧 Email: aliguinga2020@gmail.com
+- 💼 LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/ali-guinga-43770820b/)
+- 🐱 GitHub: [@yourusername](https://github.com/Guinga6)
+- 🌐 Portfolio: [yourportfolio.com](https://guinga6.github.io/aliguinga/)
 
 ## 🙏 Acknowledgments
 
@@ -455,8 +354,7 @@ If you found this project helpful, please consider giving it a star! ⭐
 
 <div align="center">
 
-**Built with ❤️ using AI and Python**
 
-[🚀 Live Demo](https://your-app-url.streamlit.app) | [📚 Documentation](https://your-docs-url.com) | [🐛 Report Bug](https://github.com/yourusername/laptop-search-engine/issues) | [💡 Feature Request](https://github.com/yourusername/laptop-search-engine/issues)
+[🚀 Live Demo]([https://your-app-url.streamlit.app](https://drive.google.com/file/d/1-glNhxtyXu6BHlqVal5EC4Pp-_pmgXnI/view))
 
 </div>
