@@ -17,10 +17,8 @@
 - [API Configuration](#-api-configuration)
 - [Dataset](#-dataset)
 - [Technology Stack](#-technology-stack)
-- [Screenshots](#-screenshots)
 - [Demo Queries](#-demo-queries)
-- [Performance](#-performance)
-
+  
 ## 🎯 Overview
 
 This project implements an intelligent laptop search system that goes beyond traditional keyword-based search. Using advanced AI technologies, it provides semantic search capabilities, intelligent filtering, and personalized product recommendations.
@@ -58,12 +56,6 @@ This project implements an intelligent laptop search system that goes beyond tra
 - **Smart Reranking**: Jina reranker for relevance optimization
 - **Dynamic Descriptions**: Mistral 7B generates personalized recommendations
 - **Relevance Scoring**: Transparent confidence metrics (0-100%)
-
-### 📱 **User Experience**
-- **Responsive Design**: Works seamlessly on desktop and mobile
-- **Clean Interface**: Organized product display with images
-- **Filter Visualization**: Clear indication of active filters
-- **Amazon Integration**: Direct purchase links and product images
 
 ## 🏗️ Architecture
 
@@ -228,7 +220,7 @@ Each laptop record contains:
   - Embeddings API (1024D vectors)
   - Reranker API (multilingual support)
 - **HuggingFace**: Mistral 7B for text generation
-- **Qdrant**: Cloud vector database with REST API
+- **Qdrant**: Cloud vector database
 
 ### **Data & ML**
 - **Pandas**: Data manipulation and analysis
@@ -241,24 +233,6 @@ Each laptop record contains:
 - **Vector Storage**: Qdrant Cloud clusters
 - **CDN**: Amazon S3 for product images
 - **Monitoring**: Streamlit analytics
-
-## 📸 Screenshots
-
-### Main Interface
-![Main Interface](screenshots/main-interface.png)
-*Clean, intuitive search interface with advanced filtering options*
-
-### Search Results
-![Search Results](screenshots/search-results.png)
-*Organized product display with images, specs, and AI descriptions*
-
-### Filter Panel
-![Filter Panel](screenshots/filter-panel.png)
-*Comprehensive filtering system with price ranges and specifications*
-
-### Mobile View
-![Mobile View](screenshots/mobile-view.png)
-*Responsive design optimized for mobile devices*
 
 ## 🎮 Demo Queries
 
@@ -282,33 +256,6 @@ Each laptop record contains:
 🔍 Query: "budget gaming setup"
 🎛️ Filters: Price $500-800, RAM 8-16GB, CPU: Core i5
 ```
-
-### Edge Cases
-```
-❌ "laptop with 128GB RAM" → No results, suggests alternatives
-❌ "$50 gaming laptop" → Impossible criteria, shows budget options
-✅ "Lenovo ThinkPad T480" → Specific model search
-```
-
-## ⚡ Performance
-
-### Response Times
-- **Average Search**: < 5-10 seconds
-- **With Filters**: < 10-20 seconds
-- **AI Description**: < 1 second
-- **Image Loading**: < 500ms
-
-### Accuracy Metrics
-- **Semantic Relevance**: 85% improvement over keyword search
-- **Filter Accuracy**: 95% correct filtering
-- **User Satisfaction**: 90%+ positive feedback
-- **Reranking Improvement**: 30% better result ordering
-
-### Scalability
-- **Concurrent Users**: 100+ simultaneous searches
-- **Database Size**: 10,000+ products supported
-- **API Rate Limits**: Optimized for production usage
-- **Cache Strategy**: Results cached for common queries
 
 ## 📈 Business Applications
 
@@ -335,15 +282,6 @@ Each laptop record contains:
 - 🐱 GitHub: [@yourusername](https://github.com/Guinga6)
 - 🌐 Portfolio: [yourportfolio.com](https://guinga6.github.io/aliguinga/)
 
-## 🙏 Acknowledgments
-
-- **Jina AI** for providing excellent embedding and reranking APIs
-- **Qdrant** for the powerful vector database platform
-- **HuggingFace** for making LLMs accessible
-- **Streamlit** for the amazing Python web framework
-- **Amazon** for providing comprehensive product data
-- **Open Source Community** for inspiration and tools
-
 ## ⭐ Star History
 
 If you found this project helpful, please consider giving it a star! ⭐
@@ -355,6 +293,5 @@ If you found this project helpful, please consider giving it a star! ⭐
 <div align="center">
 
 
-[🚀 Live Demo]([https://your-app-url.streamlit.app](https://drive.google.com/file/d/1-glNhxtyXu6BHlqVal5EC4Pp-_pmgXnI/view))
-
+[🚀 Live Demo](https://drive.google.com/file/d/1-glNhxtyXu6BHlqVal5EC4Pp-_pmgXnI/view)
 </div>
