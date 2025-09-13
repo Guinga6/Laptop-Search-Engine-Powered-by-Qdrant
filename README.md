@@ -278,15 +278,13 @@ Each laptop record contains:
 
 **Ali Guinga**
 - 📧 Email: aliguinga2020@gmail.com
-- 💼 LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/ali-guinga-43770820b/)
-- 🐱 GitHub: [@yourusername](https://github.com/Guinga6)
-- 🌐 Portfolio: [yourportfolio.com](https://guinga6.github.io/aliguinga/)
+- 💼 LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/ali-guinga-43770820b/)
+- 🐱 GitHub: [@Guinga6](https://github.com/Guinga6)
+- 🌐 Portfolio: [portfolio](https://guinga6.github.io/aliguinga/)
 
 ## ⭐ Star History
 
 If you found this project helpful, please consider giving it a star! ⭐
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/laptop-search-engine&type=Date)](https://star-history.com/#yourusername/laptop-search-engine&Date)
 
 ---
 
