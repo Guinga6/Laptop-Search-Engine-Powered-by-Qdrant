@@ -77,11 +77,10 @@ graph TD
 ### Data Flow
 1. **User Input**: Natural language query + optional filters
 2. **Embedding Generation**: Jina AI converts query to 1024D vector
-3. **Vector Search**: Qdrant finds semantically similar laptops
-4. **Filter Application**: Apply user-selected criteria
-5. **AI Reranking**: Jina reranker improves relevance order
-6. **Description Generation**: Mistral creates personalized descriptions
-7. **Result Display**: Clean, organized presentation with image
+3. **Vector Search**: Qdrant finds semantically similar laptops based on query and filters
+4. **AI Reranking**: Jina reranker improves relevance order
+5. **Description Generation**: Mistral creates personalized descriptions
+6. **Result Display**: Clean, organized presentation with image
 
 ## 🛠 Installation
 
@@ -94,8 +93,8 @@ graph TD
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/laptop-search-engine.git
-   cd laptop-search-engine
+   git clone https://github.com/Guinga6/Laptop-Search-Engine-Powered-by-Qdrant.git
+   cd Laptop-Search-Engine-Powered-by-Qdrant
    ```
 
 2. **Create virtual environment**
