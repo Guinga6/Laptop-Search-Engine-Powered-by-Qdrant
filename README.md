@@ -24,9 +24,9 @@
 This project implements an intelligent laptop search system that goes beyond traditional keyword-based search. Using advanced AI technologies, it provides semantic search capabilities, intelligent filtering, and personalized product recommendations, that shows and demonstrates the capabilities of Qdrant vector database.
 
 ### Problem Solved
-- 🔍 **Traditional search limitations**: Keyword matching fails to understand user intent
+- 🔍 **Traditional search limitations**: Keyword matching fails to understand user needs
 - 📊 **Complex specifications**: Difficult to compare technical specs across products  
-- 🎯 **Generic recommendations**: One-size-fits-all product descriptions
+- 🎯 **Generic recommendations**: Generat AI personalized recommendations
 - ⏱️ **Time-consuming discovery**: Users spend too much time finding the right laptop
 
 ### Solution
