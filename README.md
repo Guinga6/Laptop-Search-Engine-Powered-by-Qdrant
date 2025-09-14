@@ -26,7 +26,7 @@ This project implements an intelligent laptop search system that goes beyond tra
 ### Problem Solved
 - 🔍 **Traditional search limitations**: Keyword matching fails to understand user needs
 - 📊 **Complex specifications**: Difficult to compare technical specs across products  
-- 🎯 **Generic recommendations**: Generat AI personalized recommendations
+- 🎯 **Generic recommendations**: Generate AI personalized recommendations
 - ⏱️ **Time-consuming discovery**: Users spend too much time finding the right laptop
 
 ### Solution
