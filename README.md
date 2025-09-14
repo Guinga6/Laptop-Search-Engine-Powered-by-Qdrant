@@ -6,7 +6,7 @@
 [![Jina AI](https://img.shields.io/badge/Jina_AI-Embeddings-purple.svg)](https://jina.ai/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> 🚀 **An intelligent laptop discovery platform powered by vector search, AI reranking, and personalized recommendations**
+> 🚀 **An intelligent laptop discovery platform powered by Qdrant vector search, AI reranking, and personalized recommendations**
 
 ## 📋 Table of Contents
 - [Overview](#-overview)
@@ -21,7 +21,7 @@
   
 ## 🎯 Overview
 
-This project implements an intelligent laptop search system that goes beyond traditional keyword-based search. Using advanced AI technologies, it provides semantic search capabilities, intelligent filtering, and personalized product recommendations.
+This project implements an intelligent laptop search system that goes beyond traditional keyword-based search. Using advanced AI technologies, it provides semantic search capabilities, intelligent filtering, and personalized product recommendations, that shows and demonstrats the capabilities of Qdrant vector database.
 
 ### Problem Solved
 - 🔍 **Traditional search limitations**: Keyword matching fails to understand user intent
@@ -38,7 +38,7 @@ This project implements an intelligent laptop search system that goes beyond tra
 ## ✨ Features
 
 ### 🔍 **Intelligent Search**
-- **Natural Language Processing**: "gaming laptop for students under $1000"
+- **Natural Language Processing**: "gaming laptop for students"
 - **Semantic Understanding**: Recognizes intent beyond keywords
 - **Context-Aware Results**: Tailored to specific use cases
 - **Real-time Search**: Instant results with loading indicators
@@ -81,7 +81,7 @@ graph TD
 4. **Filter Application**: Apply user-selected criteria
 5. **AI Reranking**: Jina reranker improves relevance order
 6. **Description Generation**: Mistral creates personalized descriptions
-7. **Result Display**: Clean, organized presentation with images
+7. **Result Display**: Clean, organized presentation with image
 
 ## 🛠 Installation
 
@@ -198,8 +198,6 @@ Each laptop record contains:
 - **Data Source**: Amazon laptop listings
 - **Price Range**: $200 - $5,000+
 - **Brands**: 15+ major laptop manufacturers
-- **Categories**: Gaming, Business, Student, Workstation
-- **Update Frequency**: Weekly (can be automated)
 
 ### Data Pipeline
 1. **Collection**: Web crawling and wib scraping from Amazon
