@@ -194,7 +194,7 @@ Each laptop record contains:
 ```
 
 ### Dataset Statistics
-- **Total Records**: 1,000+ laptop products
+- **Total Records**: 2,000+ laptop products
 - **Data Source**: Amazon laptop listings
 - **Price Range**: $200 - $5,000+
 - **Brands**: 15+ major laptop manufacturers
