@@ -272,6 +272,10 @@ Each laptop record contains:
 - 🐱 GitHub: [@Guinga6](https://github.com/Guinga6)
 - 🌐 Portfolio: [portfolio](https://guinga6.github.io/aliguinga/)
 
+## 💡 The Big Idea
+What if every online shopping experience was as intelligent as having a knowledgeable friend who knows exactly what you need?
+That's what we're building. One search at a time, simple but efficient. 🚀
+
 ## ⭐ Star History
 
 If you found this project helpful, please consider giving it a star! ⭐
