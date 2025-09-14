@@ -274,7 +274,7 @@ Each laptop record contains:
 
 ## 💡 The Big Idea
 What if every online shopping experience was as intelligent as having a knowledgeable friend who knows exactly what you need?
-That's what we're building. One search at a time, simple but efficient. 🚀
+## That's what we're building. Simple but Efficient. 🚀
 
 ## ⭐ Star History
 
