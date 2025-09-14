@@ -6,7 +6,7 @@
 [![Jina AI](https://img.shields.io/badge/Jina_AI-Embeddings-purple.svg)](https://jina.ai/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> 🚀 **An intelligent laptop discovery platform powered by Qdrant vector search, AI reranking, and personalized recommendations**
+> 🚀 **An intelligent laptop search platform powered by Qdrant vector search, AI reranking, and personalized recommendations**
 
 ## 📋 Table of Contents
 - [Overview](#-overview)
