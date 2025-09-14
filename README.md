@@ -211,7 +211,6 @@ Each laptop record contains:
 ### **Frontend**
 - **Streamlit**: Python web framework for rapid prototyping
 - **HTML/CSS**: Custom styling and responsive design
-- **JavaScript**: Interactive elements and state management
 
 ### **Backend & APIs**
 - **Jina AI**: 
@@ -220,17 +219,11 @@ Each laptop record contains:
 - **HuggingFace**: Mistral 7B for text generation
 - **Qdrant**: Cloud vector database
 
-### **Data & ML**
+### **Data**
 - **Pandas**: Data manipulation and analysis
 - **NumPy**: Numerical computing
 - **Requests**: HTTP client for API calls
 - **PIL**: Image processing and display
-
-### **Infrastructure** (in progress)
-- **Cloud Deployment**: Streamlit Cloud / Heroku
-- **Vector Storage**: Qdrant Cloud clusters
-- **CDN**: Amazon S3 for product images
-- **Monitoring**: Streamlit analytics
 
 ## 🎮 Demo Queries
 
