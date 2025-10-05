@@ -11,15 +11,15 @@ from PIL import Image
 import io
 
 # Configuration
-JINA_API_KEY = "jina_5fe832c34e09494196c7764311ae0217yB2g2RXVw8B_cep0PLTPNkGCeyaP"
+JINA_API_KEY = ""
 MODEL = "jina-embeddings-v3"
 DIMENSIONS = 1024
-QDRANT_URL = "https://22759b96-17a5-4178-a282-980ee712b31d.us-west-2-0.aws.cloud.qdrant.io:6333"
-QDRANT_API_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIn0.pdLHBp8-SNdeGB6lD2pjYkju7qOa8Zrj5YjeB0aOqYk"
+QDRANT_URL = ""
+QDRANT_API_KEY = ""
 COLLECTION_NAME = "laptop_search"
 
 # Set HuggingFace token for Mistral
-os.environ['HF_TOKEN'] = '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'
+os.environ['HF_TOKEN'] = ''
 
 
 # Initialize clients
